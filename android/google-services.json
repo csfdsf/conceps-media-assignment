@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "54332373209",
+    "project_id": "conceps-media-assignment",
+    "storage_bucket": "conceps-media-assignment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54332373209:android:5329e03e56bdb5582ce6c8",
+        "android_client_info": {
+          "package_name": "com.prince.conceps.conceps_media_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTdyotFNJjpoLAehjqyqFXGnYyuLcJMIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
