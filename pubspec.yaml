@@ -81,6 +81,7 @@ flutter:
     - assets/images/otp-login.png
     - assets/images/name-login.png
     - assets/images/tick-verify.png
+    - assets/images/group-image.png
 
   #   - images/a_dot_ham.jpeg
 

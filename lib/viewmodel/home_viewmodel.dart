@@ -5,22 +5,27 @@ import '../data/services/game_service.dart';
 class HomeViewModel extends ChangeNotifier {
   final GameService _service = GameService();
 
-  List<Game> games = [];
-  bool isLoading = false;
-  String? error;
+  List<GameModel> games = [];
 
-  Future<void> loadGames() async {
+  bool isLoading = false;
+  String error = "";
+
+  Future<void> fetchGames() async {
+
     try {
+
       isLoading = true;
-      error = null;
       notifyListeners();
 
       games = await _service.fetchGames();
+
     } catch (e) {
-      error = "Failed to load games";
-    } finally {
-      isLoading = false;
-      notifyListeners();
+
+      error = e.toString();
+
     }
+
+    isLoading = false;
+    notifyListeners();
   }
 }
