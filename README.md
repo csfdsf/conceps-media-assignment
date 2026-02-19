@@ -4,13 +4,56 @@ Flutter Technical Assignment
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+# 🎮 Gamerz Bank Flutter Assignment
 
-A few resources to get you started if this is your first Flutter project:
+This project is developed as part of Flutter Developer Assignment.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Features
+
+- MVVM Architecture
+- Provider State Management
+- REST API Integration
+- Dynamic Dashboard UI
+- Live Games List from API
+- Game Detail Screen
+- Shared Preferences Integration
+
+---
+
+## 🏗 Architecture
+
+lib
+│
+├── core/network/api_client.dart
+├── data/models/game_model.dart
+├── data/remote/game_remote_datasource.dart
+├── data/repository/game_repository.dart
+├── viewmodel/home_viewmodel.dart
+├── view/dashboard/dashboard_screen.dart
+├── view/game/game_detail_screen.dart
+
+---
+
+## 🌐 API Used
+
+https://www.freetogame.com/api/games
+
+---
+
+## 📱 Screenshots
+
+### Dashboard
+![Dashboard](assets/screenshots/dashboard-screen/Simulator Screenshot - iPhone 16 Plus - 2026-02-19 at 16.27.53.png)
+
+### Game Detail
+![Detail](assets/screenshots/game-info-screen/Simulator Screenshot - iPhone 16 Plus - 2026-02-19 at 16.28.06.png)
+
+---
+
+## ▶️ Run Project
+
+```bash
+flutter pub get
+flutter run
